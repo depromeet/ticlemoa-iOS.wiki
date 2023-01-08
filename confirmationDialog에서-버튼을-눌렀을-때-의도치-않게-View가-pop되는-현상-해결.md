@@ -11,3 +11,9 @@
 - NavigationView 내에 TabView가 있는게 문제였음
 
 <img src="https://user-images.githubusercontent.com/81242125/211202869-478c2787-5332-4ccb-a638-7a084da955cf.jpeg">
+
+<br>
+
+# 참고자료
+
+[stackOverflow](https://stackoverflow.com/questions/74162743/interacting-with-a-confirmationdialog-or-alert-is-causing-the-parent-view-to-pop#comment130939295_74162743)
